@@ -1,5 +1,6 @@
+import pathlib
 import os, sys
-ROOT = r'C:\Users\kaish\OneDrive\Desktop\CHM_SYCS\Aqua3D'
+ROOT = str(pathlib.Path(__file__).resolve().parent.parent)
 os.chdir(ROOT)
 sys.path.insert(0, ROOT)
 from panda3d.core import loadPrcFileData

@@ -67,7 +67,7 @@ Toolchain status from `packaging/check_android_readiness.py`:
 [FAIL] Panda3D      1.10.16 - Android needs >= 1.11.0
 [WARN] Python       3.12.10 - Android wheels target 3.13+
 [OK  ] Android SDK  ...\platform-tools
-[OK  ] Android NDK  C:\Users\kaish\Downloads\android-ndk-r30-windows\android-ndk-r30
+[OK  ] Android NDK  <android-ndk-r30 path>
 [OK  ] CMake        cmake version 4.4.4
 [OK  ] Java JDK     ...\javac.EXE
 [OK  ] adb          ...\adb.EXE
