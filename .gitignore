@@ -6,3 +6,5 @@ build/
 dist/
 save_data.json
 *.log
+*.keystore
+key.properties
